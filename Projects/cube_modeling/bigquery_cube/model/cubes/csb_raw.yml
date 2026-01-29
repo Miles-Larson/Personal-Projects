@@ -1,0 +1,84 @@
+cubes:
+  - name: csb_raw
+    sql_table: `CSB`.`CSB_Raw`
+    data_source: default
+
+    joins: []
+
+    dimensions:
+      - name: datecancelled
+        sql: "{CUBE}.`DATECANCELLED`"
+        type: string
+
+      - name: dateinvtdone
+        sql: "{CUBE}.`DATEINVTDONE`"
+        type: string
+
+      - name: datetimeclosed
+        sql: "{CUBE}.`DATETIMECLOSED`"
+        type: string
+
+      - name: datetimeinit
+        sql: "{CUBE}.`DATETIMEINIT`"
+        type: string
+
+      - name: description
+        sql: "{CUBE}.`DESCRIPTION`"
+        type: string
+
+      - name: grandparent_node
+        sql: "{CUBE}.`GRANDPARENT_NODE`"
+        type: string
+
+      - name: group
+        sql: "{CUBE}.`GROUP`"
+        type: string
+
+      - name: parent_node
+        sql: "{CUBE}.`PARENT_NODE`"
+        type: string
+
+      - name: plain_english_name_for_problemcode
+        sql: "{CUBE}.`PLAIN_ENGLISH_NAME_FOR_PROBLEMCODE`"
+        type: string
+
+      - name: prjcompletedate
+        sql: "{CUBE}.`PRJCOMPLETEDATE`"
+        type: string
+
+      - name: problemcode
+        sql: "{CUBE}.`PROBLEMCODE`"
+        type: string
+
+      - name: publicresolution
+        sql: "{CUBE}.`PUBLICRESOLUTION`"
+        type: string
+
+      - name: requestid
+        sql: "{CUBE}.`REQUESTID`"
+        type: string
+
+      - name: status
+        sql: "{CUBE}.`STATUS`"
+        type: string
+
+      - name: submitto
+        sql: "{CUBE}.`SUBMITTO`"
+        type: string
+
+      - name: ward
+        sql: "{CUBE}.`WARD`"
+        type: string
+
+      - name: speedtoresolution
+        sql: "{CUBE}.`SpeedToResolution`"
+        type: string
+
+    measures:
+      - name: count
+        type: count
+
+    pre_aggregations:
+      # Pre-aggregation definitions go here.
+      # Learn more in the documentation: https://cube.dev/docs/caching/pre-aggregations/getting-started
+

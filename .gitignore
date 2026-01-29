@@ -7,3 +7,6 @@ secret_api.py
 *.pyc
 *.mid
 *.csv
+*.env
+secret_keys
+secrets.*

@@ -1,0 +1,14 @@
+{
+  "name": "my-cube-project",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "cubejs-server"
+  },
+  "template": "docker",
+  "templateVersion": "1.3.18",
+  "devDependencies": {
+    "@cubejs-backend/bigquery-driver": "^1.3.18",
+    "@cubejs-backend/server": "^1.3.18"
+  }
+}
